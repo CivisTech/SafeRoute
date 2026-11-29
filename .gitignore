@@ -1,0 +1,6 @@
+# Configuraciones de WebStorm
+.idea/
+
+# Archivos temporales del sistema
+.DS_Store
+Thumbs.db
