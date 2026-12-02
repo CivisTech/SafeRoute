@@ -1,192 +1,968 @@
 <!DOCTYPE html>
 <html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pagina Safe Route</title>
-    <meta name="description" content="Pagina web enfocada en el producto SafeRoute para el curso de IHC y tecnologias moviles - Tito Gutierrez">
-    <link rel ="stylesheet" href="assets/styles/styles.css">
-    <link rel="icon" type="image/x-icon" href="favicon.ico">
-</head>
-<body id="Inicio">
-    <header class="CHeader"> <!--La clase header contiene: logo, menu para navegar, boton CTA-->
-        <!-- LOGO -->
-        <div class=" CContainer CHeader-interno">
-            <a class= "CLogo" href="#Inicio">
-                 <img src="assets/images/logoSF.svg" alt="logo de SafeRoute" width="48" heigth="48">
-            </a>
-            <!-- MENU -->
-            <nav class="CNav">
-                <a class="CEnlace-nav" href="#Inicio">Inicio</a>
-                <a class="CEnlace-nav" href="#">Como funciona</a>
-                <a class="CEnlace-nav" href="#">Caracteristicas</a>
-                <a class="CEnlace-nav" href="#">Sobre nosotros</a>
-            </nav>
-            <!-- BOTON Iniciar sesion -->
-             <a class="btn CLogin" href="#">
-                <img class="CIcono" src="assets/images/login.svg" alt="" width="20" height="20">
-                <span>Iniciar Sesion</span>
-             </a>
-
-             <!-- RESPONSIVE DESDE HTML -->
-              <details class="CMenu-movil">
-                <summary class="CMenu-boton">Menu</summary>
-                <nav class="CNav">
-                    <a  href="#Inicio">Inicio</a>
-                    <a  href="#">Como funciona</a>
-                    <a  href="#">Caracteristicas</a>
-                    <a  href="#">Sobre nosotros</a>
-                    <a href="#">Iniciar sesión</a>
-                </nav>
-              </details>
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   SafeRoute | Planifica tu recorrido
+  </title>
+  <meta content="Explora rutas, consulta el contexto de tu entorno y planifica tu recorrido con SafeRoute." name="description"/>
+  <link href="../../../Desktop/UPC%20V/IHC/SafeRoute_Web_Integrada/safe-route/styles.css" rel="stylesheet"/>
+  <script defer="" src="../../../Desktop/UPC%20V/IHC/SafeRoute_Web_Integrada/safe-route/app.js">
+  </script>
+ </head>
+ <body id="home">
+  <header class="site-header">
+   <!--La clase header contiene: logo, menu para navegar, boton CTA-->
+   <!-- LOGO -->
+   <div class="container header-inner">
+    <a class="logo" href="#home">
+     <img alt="logo de SafeRoute" height="48" src="../../../Desktop/UPC%20V/IHC/SafeRoute_Web_Integrada/safe-route/images/logo-sf.svg" width="48"/>
+    </a>
+    <!-- MENU -->
+    <nav class="nav">
+     <a class="nav-link" href="#home">
+      Inicio
+     </a>
+     <a class="nav-link" href="#map">
+      Mapa y rutas
+     </a>
+     <a class="nav-link" href="#how-it-works">
+      Cómo funciona
+     </a>
+     <a class="nav-link" href="#features">
+      Características
+     </a>
+     <a class="nav-link" href="#about">
+      Sobre nosotros
+     </a>
+    </nav>
+    <!-- BOTON Iniciar sesion -->
+    <a class="button login-button" data-dialog="profileDialog" href="#profileDialog">
+     <img alt="" class="icon" height="20" src="../../../Desktop/UPC%20V/IHC/SafeRoute_Web_Integrada/safe-route/images/login.svg" width="20"/>
+     <span>
+      Iniciar sesión
+     </span>
+    </a>
+    <!-- RESPONSIVE DESDE HTML -->
+    <details class="mobile-menu">
+     <summary class="menu-button">
+      Menú
+     </summary>
+     <nav class="mobile-links">
+      <a class="nav-link" href="#map">
+       Mapa y rutas
+      </a>
+      <a href="#home">
+       Inicio
+      </a>
+      <a href="#how-it-works">
+       Cómo funciona
+      </a>
+      <a href="#features">
+       Características
+      </a>
+      <a href="#about">
+       Sobre nosotros
+      </a>
+      <a data-dialog="profileDialog" href="#profileDialog">
+       Mi perfil
+      </a>
+     </nav>
+    </details>
+   </div>
+  </header>
+  <main id="content">
+   <!-- El contenido principal es: hero, secciones 1,2,3 y 4-->
+   <section class="hero">
+    <div class="container hero-inner">
+     <!-- PARTE IZQUIERDA DEL HERO, PURO TEXTO -->
+     <div class="hero-text">
+      <p class="eyebrow">
+       <span>
+        Moverte con confianza empieza aquí
+       </span>
+      </p>
+      <h1 id="hero-title">
+       Planifica tu ruta
+       <span>
+        más segura
+       </span>
+      </h1>
+      <p class="hero-description">
+       Explora alternativas para llegar a tu destino, identifica zonas de riesgo y toma decisiones con mayor información en Lima Metropolitana.
+      </p>
+      <div class="hero-actions">
+       <a class="button safe-route-button" data-priority="risk" href="#route-planner">
+        <img alt="" class="icon" height="20" src="../../../Desktop/UPC%20V/IHC/SafeRoute_Web_Integrada/safe-route/images/shield.svg" width="20"/>
+        <span>
+         Ruta segura
+        </span>
+       </a>
+       <a class="button fast-route-button" data-priority="time" href="#route-planner">
+        <img alt="" class="icon" height="20" src="../../../Desktop/UPC%20V/IHC/SafeRoute_Web_Integrada/safe-route/images/zap.svg" width="20"/>
+        <span>
+         Ruta rápida
+        </span>
+       </a>
+      </div>
+      <a class="map-link" href="#map">
+       <img alt="" class="icon" height="20" src="../../../Desktop/UPC%20V/IHC/SafeRoute_Web_Integrada/safe-route/images/map.svg" width="20"/>
+       <span>
+        Explorar el mapa
+       </span>
+      </a>
+     </div>
+     <!-- PARTE DERECHA DEL HERO, LA IMAGEN -->
+     <div class="hero-image">
+      <div class="hero-map-image">
+       <img alt="Mapa ilustrativo" src="../../../Desktop/UPC%20V/IHC/SafeRoute_Web_Integrada/safe-route/images/hero-map.svg"/>
+      </div>
+     </div>
+    </div>
+   </section>
+   <section class="section planning-section" id="map">
+    <div class="container">
+     <div class="workspace-heading">
+      <div>
+       <p class="eyebrow">
+        TU RECORRIDO
+       </p>
+       <h2>
+        Explora y planifica
+       </h2>
+       <p>
+        Conoce tu entorno y encuentra una alternativa que se adapte a ti.
+       </p>
+      </div>
+      <nav aria-label="Herramientas" class="workspace-links">
+       <a href="#route-planner">
+        Rutas
+       </a>
+       <a href="#alerts">
+        Alertas
+       </a>
+       <a href="#reports">
+        Reportar
+       </a>
+       <a data-dialog="profileDialog" href="#profileDialog">
+        Perfil
+       </a>
+      </nav>
+     </div>
+     <p class="data-notice">
+      <strong>
+       Datos de ejemplo.
+      </strong>
+      El mapa, los riesgos y los recorridos son ilustrativos; no sirven para navegación real ni para tomar decisiones de seguridad.
+     </p>
+     <div class="workspace-grid">
+      <div class="map-panel">
+       <div class="panel-heading">
+        <h3>
+         Mapa del entorno
+        </h3>
+        <button class="action-button secondary-button" id="locateMe" type="button">
+         Mi ubicación
+        </button>
+       </div>
+       <div aria-label="Capas del mapa" class="map-layers">
+        <label>
+         <input checked="" data-layer="riskLayer" type="checkbox"/>
+         Riesgo
+        </label>
+        <label>
+         <input data-layer="heatLayer" type="checkbox"/>
+         Mapa de calor
+        </label>
+        <label>
+         <input checked="" data-layer="lightLayer" type="checkbox"/>
+         Iluminación
+        </label>
+        <label>
+         <input checked="" data-layer="helpLayer" type="checkbox"/>
+         Puntos de apoyo
+        </label>
+       </div>
+       <div class="interactive-map" id="interactiveMap">
+        <svg aria-label="Mapa esquemático de un barrio ficticio" id="routeMap" role="img" viewbox="0 0 740 460">
+         <defs>
+          <pattern height="9" id="unknownPattern" patterntransform="rotate(45)" patternunits="userSpaceOnUse" width="9">
+           <rect fill="#e2e8f0" height="9" width="9">
+           </rect>
+           <line stroke="#94a3b8" stroke-width="3" x1="0" x2="0" y1="0" y2="9">
+           </line>
+          </pattern>
+          <radialgradient id="heatGradient">
+           <stop stop-color="#dc2626" stop-opacity=".68">
+           </stop>
+           <stop offset="1" stop-color="#f59e0b" stop-opacity="0">
+           </stop>
+          </radialgradient>
+         </defs>
+         <rect fill="#eef2f5" height="460" width="740">
+         </rect>
+         <g fill="#dce5e8" stroke="#d1dbe0">
+          <rect height="45" rx="5" width="50" x="25" y="25">
+          </rect>
+          <rect height="45" rx="5" width="130" x="125" y="25">
+          </rect>
+          <rect height="45" rx="5" width="130" x="305" y="25">
+          </rect>
+          <rect height="45" rx="5" width="130" x="485" y="25">
+          </rect>
+          <rect height="45" rx="5" width="50" x="665" y="25">
+          </rect>
+          <rect height="85" rx="5" width="130" x="125" y="120">
+          </rect>
+          <rect height="85" rx="5" width="130" x="305" y="120">
+          </rect>
+          <rect height="85" rx="5" width="130" x="485" y="120">
+          </rect>
+          <rect height="85" rx="5" width="130" x="125" y="255">
+          </rect>
+          <rect height="85" rx="5" width="130" x="305" y="255">
+          </rect>
+          <rect height="85" rx="5" width="130" x="485" y="255">
+          </rect>
+          <rect height="45" rx="5" width="130" x="125" y="390">
+          </rect>
+          <rect height="45" rx="5" width="130" x="305" y="390">
+          </rect>
+          <rect height="45" rx="5" width="130" x="485" y="390">
+          </rect>
+         </g>
+         <rect fill="#bfdfc5" height="75" rx="8" width="120" x="130" y="125">
+         </rect>
+         <path d="M145 185 L235 140 M145 140 L235 185" stroke="#e5f2df" stroke-width="7">
+         </path>
+         <g id="riskLayer" opacity=".72">
+          <rect fill="#b6dfc0" height="85" rx="6" width="130" x="305" y="120">
+          </rect>
+          <rect fill="#fde4a2" height="85" rx="6" width="130" x="485" y="120">
+          </rect>
+          <rect fill="#f6b6b6" height="85" rx="6" width="130" x="305" y="255">
+          </rect>
+          <rect fill="url(#unknownPattern)" height="85" rx="6" width="130" x="485" y="255">
+          </rect>
+          <g fill="#334155" font-size="12" font-weight="bold" text-anchor="middle">
+           <text x="370" y="165">
+            Bajo
+           </text>
+           <text x="550" y="165">
+            Medio
+           </text>
+           <text x="370" y="300">
+            Alto
+           </text>
+           <text x="550" y="300">
+            Sin datos
+           </text>
+          </g>
+         </g>
+         <g fill="none" stroke="#fff" stroke-width="28">
+          <path d="M0 95H740 M0 230H740 M0 365H740 M100 0V460 M280 0V460 M460 0V460 M640 0V460">
+          </path>
+         </g>
+         <g stroke="#d6dfe5" stroke-dasharray="5 6" stroke-width="1.5">
+          <path d="M0 95H740 M0 230H740 M0 365H740 M100 0V460 M280 0V460 M460 0V460 M640 0V460">
+          </path>
+         </g>
+         <g hidden="" id="heatLayer">
+          <circle cx="370" cy="300" fill="url(#heatGradient)" r="95">
+          </circle>
+          <circle cx="550" cy="165" fill="url(#heatGradient)" r="65">
+          </circle>
+         </g>
+         <g fill="none" id="lightLayer" stroke="#e1b34b" stroke-dasharray="2 13" stroke-linecap="round" stroke-width="4">
+          <path d="M100 87H640 M100 222H280 M460 222H640 M92 95V365 M632 95V230">
+          </path>
+         </g>
+         <g fill="#526477" font-size="11" text-anchor="middle">
+          <text x="190" y="85">
+           Av. Principal
+          </text>
+          <text x="370" y="220">
+           Av. del Parque
+          </text>
+          <text x="550" y="355">
+           Calle Sur
+          </text>
+          <text x="190" y="150">
+           Parque
+          </text>
+         </g>
+         <g fill="#166534" id="helpLayer" stroke="#fff" stroke-width="2">
+          <rect height="26" rx="7" width="26" x="263" y="134">
+          </rect>
+          <rect height="26" rx="7" width="26" x="623" y="270">
+          </rect>
+          <g fill="#fff" font-size="18" stroke="none" text-anchor="middle">
+           <text x="276" y="153">
+            +
+           </text>
+           <text x="636" y="289">
+            +
+           </text>
+          </g>
+         </g>
+         <g fill="none" id="routeLayer" stroke-linecap="round" stroke-linejoin="round">
+         </g>
+         <g hidden="" id="positionLayer">
+          <circle fill="#2563eb" opacity=".22" r="16">
+          </circle>
+          <circle fill="#2563eb" r="8" stroke="white" stroke-width="3">
+          </circle>
+         </g>
+        </svg>
+        <div class="map-points" id="mapPoints">
         </div>
-    </header>
-
-    <main id="contenido"> <!-- El contenido principal es: hero, secciones 1,2,3 y 4-->
-        <section class="CHero">
-            <div class="CContainer CHero-interno">
-                <!-- PARTE IZQUIERDA DEL HERO, PURO TEXTO -->
-                <div class="CHerotext">
-                    <p class="subtitulo">
-                        <span>"Moverte con confianza empieza aquí</span>
-                    </p>
-                    <h1 id="hero-titulo">Planifica tu ruta <span>más segura</span>
-                    </h1>
-                    <p class="hero-descripcion">
-                        "Explora alternativas para llegar a tu destino, identifica zonas de riesgo y toma decisiones con mayor información en Lima Metropolitana."
-                    </p>
-                    <div class="hero-botones">
-                        <a class="btn btn-rutaS" href="#como-funciona">
-                            <img class="CIcono" src="assets/images/shield.svg" alt="" width="20" height="20">
-                            <span>Ruta segura</span>
-                        </a>
-
-                        <a class="btn btn-rutaR" href="#como-funciona">
-                            <img class="CIcono" src="assets/images/zap.svg" alt="" width="20" height="20">
-                            <span>Ruta Rapida</span></a>
-                    </div>
-                    <a class="hero-map" href="#caracteristicas">
-                        <img class="CIcono" src="assets/images/map.svg" alt="" width="20" height="20">
-                        <span>Explorar el mapa</span>
-                    </a>
-                </div>
-                <!-- PARTE DERECHA DEL HERO, LA IMAGEN -->
-                 <div class="CHeroimg">
-                    <div class="mapa">
-                        <img src="assets/images/hero-map.svg" alt="Mapa ilustrativo">
-                    </div>
-
-                 </div>
-
-            </div>
-
-        </section>
-
-        <!--SECCIÓN 1: COMO FUNCIONA -->
-        <section class="CSeccion" id="como-funciona">
-            <div class="CContainer">
-                <div class="seccion-texto">
-                    <p>FÁCIL DE UTILIZAR</p>
-                    <h2 id="pasos">¿Como funciona?</h2>
-                    <p>De tu punto de partida al destino, en cuatro pasoss sencillos</p>
-                </div>
-                <div class="seccion-pasos">
-                    <article class="pasos-cartilla">
-                        <img src="assets/images/map-pin.svg" alt="" width="32" height="32">
-                        <span class="CNumero-paso">01</span>
-                        <h3>Ingresa tu destino</h3>
-                        <p>Indica a donde quieres ir y desde que punto iniciaras el recorrido</p>
-                    </article>
-                    <article class="pasos-cartilla">
-                        <img src="assets/images/sliders.svg" alt="" width="32" height="32">
-                        <span class="CNumero-paso">02</span>
-                        <h3>Define tu prioridad</h3>
-                        <p>Elige la seguridad, el tiempo o la distancia como criterio principal.</p>
-                    </article>
-                    <article class="pasos-cartilla">
-                        <img src="assets/images/route.svg" alt="" width="32" height="32">
-                        <span class="CNumero-paso">03</span>
-                        <h3>Compara las rutas</h3>
-                        <p>Revisa alternativas e identifica iluminación, incidentes y puntos de apoyo</p>
-                    </article>
-                    <article class="pasos-cartilla">
-                        <img src="assets/images/footprints.svg" alt="" width="32" height="32">
-                        <span class="CNumero-paso">04</span>
-                        <h3>Inicia tu recorrido</h3>
-                        <p>Sigue la ruta elegida y consulta los avisos relacionados con el trayecto.</p>
-                    </article>
-                </div>
-            </div>
-        </section>
-        <!-- SECCIÓN 2: CARACTERISTICAS -->
-         <section class="CSeccion" id="caracteristicas">
-            <div class="CContainer">
-                <div class="seccion-texto"> 
-                    <H2>Caracteristicas</H2>
-                    <p>Herramietnas para desplazarte con mas contexto y menos incertidumbre</p>
-                </div>
-                <div class="seccion-caracteristicas">
-                    <article class="carac-cartila">
-                        <img class="CIcono" src="assets/images/shield.svg" alt="" width="48" height="48">
-                        <h3>Rutas seguras</h3>
-                        <p>Compara trayectos considerando zonas de riesgo, iluminación y lugares de apoyo.</p>
-                        <span class="carac-objetivo">Planificacion de rutas</span>
-                    </article>
-                    <article class="carac-cartila">
-                        <img class="CIcono" src="assets/images/clock.svg" alt="" width="48" height="48">
-                        <h3>Información oportuna</h3>
-                        <p>Consulta información contextual de tu recorrido. La demo utiliza datos simulados.</p>
-                        <span class="carac-objetivo">Contexto de la zona</span>
-                    </article>
-                    <article class="carac-cartila">
-                        <img class="CIcono" src="assets/images/bell.svg" alt="" width="48" height="48">
-                        <h3>Alertas locales</h3>
-                        <p>Visualiza avisos de ejemplo sobre incidentes y cambios relevantes cerca de tu ruta</p>
-                        <span class="carac-objetivo">Prevención y orientación</span>
-                    </article>
-                    <article class="carac-cartila">
-                        <img class="CIcono" src="assets/images/users.svg" alt="" width="48" height="48">
-                        <h3>Comunidad</h3>
-                        <p>Conoce cómo los reportes ciudadanos pueden aportar información para otros usuarios.</p>
-                        <span class="carac-objetivo">Reportes colaborativos</span>
-                    </article>
-                </div>
-            </div>
-         </section>
-    </main>
-    <!-- Footer -->
-     <footer class="CFooter" id="nosotros">
-        <div class="CContainer CFooter-interno">
-
-            <div class="footer-nosotros">
-                <a href="Inicio">
-                    <img src="assets/images/logoSF.svg">
-                    <Span>SafeRoute</Span>
-                </a>
-                <p>Tu seguridad, nuestro objetivo</p>
-                <p>Una propuedas de CivisTech para Lima Metropolitana</p> 
-            </div>
-        
-
-
-            <div class="CFooter-columna">
-                <h2>Producto</h2>
-                <a href="#">Como funciona</a>
-                <a href="#">Caracteristicas</a>
-                <a href="#">Rutas y Alertas</a>
-            </div>
-
-            <div class="CFooter-columna">
-                <h2>Información</h2>
-                <a href="#">Sobre CivisTech</a>
-                <a href="#">Volver al inicio</a>
-                <a href="#">Acceder a la aplicacion</a>
-            </div>
-            
-
+       </div>
+       <div aria-label="Lugares del mapa" class="place-links" id="placeLinks">
+       </div>
+       <div class="map-legend">
+        <span>
+         <i class="legend-dot low">
+         </i>
+         Bajo
+        </span>
+        <span>
+         <i class="legend-dot medium">
+         </i>
+         Medio
+        </span>
+        <span>
+         <i class="legend-dot high">
+         </i>
+         Alto
+        </span>
+        <span>
+         <i class="legend-dot unknown">
+         </i>
+         Sin datos
+        </span>
+       </div>
+       <p class="small-text" hidden="" id="heatNote">
+        Mapa de calor: concentración de reportes de las últimas 24 h, no probabilidad de delito.
+       </p>
+       <p class="status-text" id="locationStatus" role="status">
+        Explora el mapa sin compartir tu ubicación.
+       </p>
+       <div aria-live="polite" class="zone-detail" id="zoneDetail">
+        <h4 id="zoneName">
+         Selecciona un punto del mapa
+        </h4>
+        <p id="zoneInfo">
+         Consulta el riesgo, iluminación, puntos de apoyo y vigencia de los datos.
+        </p>
+        <p class="small-text" id="zoneUpdated">
+        </p>
+        <div class="inline-actions" hidden="" id="zoneActions">
+         <button class="action-button secondary-button" id="setOrigin" type="button">
+          Usar como origen
+         </button>
+         <button class="action-button secondary-button" id="setDestination" type="button">
+          Usar como destino
+         </button>
+         <button class="text-button" id="zoneError" type="button">
+          Avisar error
+         </button>
         </div>
-     </footer>
-
-    <script src="assets/scripts/main.js"></script>
-</body>
+       </div>
+       <p class="small-text" id="helpInfo">
+        Puntos registrados: farmacia (Av. del Parque) y módulo de atención (Calle Sur). Su disponibilidad no está verificada.
+       </p>
+      </div>
+      <div class="planner-panel" id="route-planner">
+       <h3>
+        Planifica tu ruta
+       </h3>
+       <p class="muted">
+        Elige el origen, el destino y tu prioridad.
+       </p>
+       <form class="stack-form" id="routeForm">
+        <label for="originSelect">
+         Punto de partida
+        </label>
+        <select id="originSelect" required="">
+         <option value="">
+          Selecciona el origen
+         </option>
+        </select>
+        <label for="destinationSearch">
+         Destino
+        </label>
+        <input aria-controls="destinationResults" autocomplete="off" id="destinationSearch" placeholder="Busca un lugar o una calle" required="" type="search"/>
+        <div class="search-results" hidden="" id="destinationResults">
+        </div>
+        <p class="small-text" id="destinationStatus" role="status">
+         Selecciona un resultado o un punto en el mapa.
+        </p>
+        <label for="routePriority">
+         Priorizar
+        </label>
+        <select id="routePriority">
+         <option value="risk">
+          Menor riesgo estimado
+         </option>
+         <option value="time">
+          Menor tiempo
+         </option>
+         <option value="distance">
+          Menor distancia
+         </option>
+        </select>
+        <button class="action-button primary-button" type="submit">
+         Buscar rutas
+        </button>
+       </form>
+       <p class="status-text" id="routeStatus" role="status">
+       </p>
+       <div hidden="" id="routeResults">
+        <div class="panel-heading">
+         <h4>
+          Alternativas
+         </h4>
+         <button aria-expanded="false" class="text-button" id="compareRoutes" type="button">
+          Comparar
+         </button>
+        </div>
+        <div class="route-list" id="routeList">
+        </div>
+        <p class="small-text">
+         Priorizar seguridad no garantiza ausencia de riesgo.
+        </p>
+        <button class="action-button primary-button" disabled="" id="startRoute" type="button">
+         Iniciar recorrido
+        </button>
+       </div>
+      </div>
+     </div>
+     <div class="comparison-panel" hidden="" id="comparisonPanel">
+      <div class="panel-heading">
+       <h3>
+        Comparación de rutas
+       </h3>
+       <button class="text-button" id="closeComparison" type="button">
+        Cerrar
+       </button>
+      </div>
+      <div class="table-scroll">
+       <table>
+        <thead id="comparisonHead">
+        </thead>
+        <tbody id="comparisonBody">
+        </tbody>
+       </table>
+      </div>
+     </div>
+     <div class="navigation-panel" hidden="" id="navigationPanel">
+      <div class="panel-heading">
+       <div>
+        <p class="eyebrow">
+         RECORRIDO ACTUAL
+        </p>
+        <h3 id="navigationTitle">
+         Tu recorrido
+        </h3>
+       </div>
+       <button class="action-button secondary-button" id="finishRoute" type="button">
+        Finalizar
+       </button>
+      </div>
+      <p id="navigationStatus" role="status">
+      </p>
+      <progress id="routeProgress" max="100" value="0">
+      </progress>
+      <p class="small-text" id="navigationMetrics">
+      </p>
+      <div class="inline-actions">
+       <button class="action-button primary-button" id="advanceRoute" type="button">
+        Siguiente tramo
+       </button>
+       <button class="action-button secondary-button" disabled="" id="recalculateRoute" type="button">
+        Recalcular ruta
+       </button>
+       <button class="text-button" id="showPositionOptions" type="button">
+        Cambiar posición
+       </button>
+       <button class="text-button" hidden="" id="continueRoute" type="button">
+        Conservar ruta
+       </button>
+      </div>
+      <div class="inline-actions" hidden="" id="positionOptions">
+       <label for="positionSelect">
+        Posición en el mapa
+       </label>
+       <select id="positionSelect">
+       </select>
+       <button class="action-button secondary-button" id="updatePosition" type="button">
+        Actualizar posición
+       </button>
+      </div>
+      <p class="status-text" id="navigationWarning" role="status">
+      </p>
+     </div>
+     <div aria-live="polite" class="zone-detail" hidden="" id="routeSummary">
+     </div>
+    </div>
+   </section>
+   <section class="section community-section" id="alerts">
+    <div class="container community-grid">
+     <div class="community-panel">
+      <div class="panel-heading">
+       <div>
+        <p class="eyebrow">
+         TU ENTORNO
+        </p>
+        <h2>
+         Alertas
+        </h2>
+       </div>
+       <button class="action-button secondary-button" id="refreshAlerts" type="button">
+        Actualizar
+       </button>
+      </div>
+      <p class="muted">
+       Consulta los avisos del entorno y su relación con tu recorrido.
+      </p>
+      <label class="check-label">
+       <input id="nearbyOnly" type="checkbox"/>
+       Solo cercanas
+      </label>
+      <p class="status-text" id="alertStatus" role="status">
+      </p>
+      <div class="alert-list" id="alertList">
+      </div>
+     </div>
+     <div class="community-panel" id="reports">
+      <p class="eyebrow">
+       COMUNIDAD
+      </p>
+      <h2>
+       Reporta un incidente
+      </h2>
+      <p class="muted">
+       Describe lo ocurrido. Los reportes se conservan solo durante esta visita.
+      </p>
+      <form class="stack-form" id="reportForm">
+       <label for="incidentType">
+        Tipo de incidente
+       </label>
+       <select id="incidentType" required="">
+        <option value="">
+         Selecciona un tipo
+        </option>
+        <option>
+         Robo
+        </option>
+        <option>
+         Iluminación deficiente
+        </option>
+        <option>
+         Obstrucción de vía
+        </option>
+        <option>
+         Otro
+        </option>
+       </select>
+       <label for="incidentLocation">
+        Ubicación
+       </label>
+       <select id="incidentLocation" required="">
+        <option value="">
+         Selecciona la zona
+        </option>
+       </select>
+       <label for="incidentDescription">
+        Descripción
+       </label>
+       <textarea id="incidentDescription" maxlength="300" minlength="10" placeholder="Describe lo ocurrido sin datos personales" required="" rows="3"></textarea>
+       <button class="action-button primary-button" type="submit">
+        Revisar reporte
+       </button>
+      </form>
+      <div hidden="" id="reportReview">
+       <h3>
+        Revisa tu reporte
+       </h3>
+       <p id="reportPreview">
+       </p>
+       <div class="inline-actions">
+        <button class="action-button secondary-button" id="editReport" type="button">
+         Editar
+        </button>
+        <button class="action-button primary-button" id="sendReport" type="button">
+         Confirmar reporte
+        </button>
+       </div>
+      </div>
+      <p class="status-text" id="reportStatus" role="status">
+      </p>
+      <button class="text-button" hidden="" id="newReport" type="button">
+       Registrar otro incidente
+      </button>
+      <details class="report-history">
+       <summary>
+        Mis reportes de esta visita
+       </summary>
+       <ul id="reportHistory">
+       </ul>
+      </details>
+      <button class="text-button" data-dialog="errorDialog" type="button">
+       Avisar error en información de seguridad
+      </button>
+     </div>
+    </div>
+   </section>
+   <button aria-label="Opciones de emergencia SOS" class="sos-button" data-dialog="sosDialog" type="button">
+    SOS
+   </button>
+   <dialog class="site-dialog" id="errorDialog">
+    <div class="panel-heading">
+     <h2>
+      Avisar error
+     </h2>
+     <button aria-label="Cerrar" class="close-button" data-close="" type="button">
+      ×
+     </button>
+    </div>
+    <form class="stack-form" id="errorForm">
+     <label for="errorZone">
+      Zona
+     </label>
+     <select id="errorZone" required="">
+     </select>
+     <label for="errorType">
+      Información incorrecta
+     </label>
+     <select id="errorType" required="">
+      <option value="">
+       Selecciona el tipo
+      </option>
+      <option>
+       Riesgo
+      </option>
+      <option>
+       Iluminación
+      </option>
+      <option>
+       Punto de apoyo
+      </option>
+      <option>
+       Información desactualizada
+      </option>
+     </select>
+     <label for="errorDescription">
+      Descripción
+     </label>
+     <textarea id="errorDescription" maxlength="300" minlength="10" required="" rows="3"></textarea>
+     <button class="action-button primary-button" type="submit">
+      Enviar aviso
+     </button>
+    </form>
+    <p class="status-text" id="errorStatus" role="status">
+    </p>
+   </dialog>
+   <dialog class="site-dialog" id="finishDialog">
+    <h2>
+     ¿Finalizar recorrido?
+    </h2>
+    <p>
+     Se detendrá el seguimiento de esta ruta y podrás consultar el resumen.
+    </p>
+    <div class="inline-actions">
+     <button class="action-button secondary-button" data-close="" type="button">
+      Continuar recorrido
+     </button>
+     <button class="action-button primary-button" id="confirmFinish" type="button">
+      Finalizar
+     </button>
+    </div>
+   </dialog>
+   <dialog class="site-dialog" id="sosDialog">
+    <div class="panel-heading">
+     <h2>
+      Asistencia SOS
+     </h2>
+     <button aria-label="Cerrar" class="close-button" data-close="" type="button">
+      ×
+     </button>
+    </div>
+    <p class="data-notice">
+     <strong>
+      Modo de demostración.
+     </strong>
+     No se realizarán llamadas ni envíos. Si estás en peligro real, usa los servicios de emergencia de tu zona.
+    </p>
+    <p>
+     Acciones previstas: llamar al 105 y avisar a los contactos elegidos, si hay ubicación disponible.
+    </p>
+    <p class="status-text" id="sosRecipients">
+    </p>
+    <p class="small-text" id="sosPosition">
+    </p>
+    <div class="inline-actions">
+     <button class="action-button secondary-button" data-close="" type="button">
+      Cancelar
+     </button>
+     <button class="action-button danger-button" id="confirmSos" type="button">
+      Confirmar SOS
+     </button>
+    </div>
+    <p id="sosResult" role="status">
+    </p>
+   </dialog>
+   <dialog class="site-dialog" id="profileDialog">
+    <div class="panel-heading">
+     <h2>
+      Mi perfil
+     </h2>
+     <button aria-label="Cerrar" class="close-button" data-close="" type="button">
+      ×
+     </button>
+    </div>
+    <p class="small-text">
+     Perfil local de esta visita. Usa datos ficticios; no se crean cuentas en un servidor.
+    </p>
+    <details class="account-access" id="accountAccess">
+     <summary>
+      Acceso local
+     </summary>
+     <p class="small-text">
+      Usa un alias y un código inventado. Solo se conservan en memoria durante esta visita.
+     </p>
+     <form class="stack-form" id="accountForm">
+      <label for="accountAction">
+       Acción
+      </label>
+      <select id="accountAction">
+       <option value="login">
+        Iniciar sesión
+       </option>
+       <option value="register">
+        Crear perfil
+       </option>
+       <option value="recover">
+        Restablecer código local
+       </option>
+      </select>
+      <label for="accountAlias">
+       Alias
+      </label>
+      <input autocomplete="off" id="accountAlias" maxlength="40" placeholder="Ej.: visitante" required=""/>
+      <label for="accountCode">
+       Código de acceso de ejemplo
+      </label>
+      <input autocomplete="off" id="accountCode" maxlength="20" minlength="4" required="" type="password"/>
+      <button class="action-button primary-button" type="submit">
+       Continuar
+      </button>
+     </form>
+     <p class="status-text" id="accountStatus" role="status">
+     </p>
+    </details>
+    <form class="stack-form" id="profileForm">
+     <label for="profileName">
+      Nombre o alias
+     </label>
+     <input id="profileName" maxlength="40" placeholder="Tu alias" required="">
+      <label for="contactName">
+       Contacto de confianza (alias)
+      </label>
+      <input id="contactName" maxlength="40" placeholder="Ej.: Familiar">
+       <label class="check-label">
+        <input id="allowLocation" type="checkbox"/>
+        Permitir mostrar una posición de ejemplo en el mapa (no se usa GPS).
+       </label>
+       <button class="action-button primary-button" type="submit">
+        Guardar perfil
+       </button>
+       <button class="text-button" id="clearProfile" type="button">
+        Cerrar sesión local
+       </button>
+      </input>
+     </input>
+    </form>
+    <p class="status-text" id="profileStatus" role="status">
+    </p>
+   </dialog>
+   <!--SECCIÓN 1: COMO FUNCIONA -->
+   <section class="section" id="how-it-works">
+    <div class="container">
+     <div class="section-heading">
+      <p>
+       FÁCIL DE UTILIZAR
+      </p>
+      <h2 id="steps">
+       ¿Cómo funciona?
+      </h2>
+      <p>
+       De tu punto de partida al destino, en cuatro pasos sencillos
+      </p>
+     </div>
+     <div class="steps-grid">
+      <article class="step-card">
+       <img alt="" height="32" src="../../../Desktop/UPC%20V/IHC/SafeRoute_Web_Integrada/safe-route/images/map-pin.svg" width="32"/>
+       <span class="step-number">
+        01
+       </span>
+       <h3>
+        Ingresa tu destino
+       </h3>
+       <p>
+        Indica adónde quieres ir y desde qué punto iniciarás el recorrido
+       </p>
+      </article>
+      <article class="step-card">
+       <img alt="" height="32" src="../../../Desktop/UPC%20V/IHC/SafeRoute_Web_Integrada/safe-route/images/sliders.svg" width="32"/>
+       <span class="step-number">
+        02
+       </span>
+       <h3>
+        Define tu prioridad
+       </h3>
+       <p>
+        Elige la seguridad, el tiempo o la distancia como criterio principal.
+       </p>
+      </article>
+      <article class="step-card">
+       <img alt="" height="32" src="../../../Desktop/UPC%20V/IHC/SafeRoute_Web_Integrada/safe-route/images/route.svg" width="32"/>
+       <span class="step-number">
+        03
+       </span>
+       <h3>
+        Compara las rutas
+       </h3>
+       <p>
+        Revisa alternativas e identifica iluminación, incidentes y puntos de apoyo
+       </p>
+      </article>
+      <article class="step-card">
+       <img alt="" height="32" src="../../../Desktop/UPC%20V/IHC/SafeRoute_Web_Integrada/safe-route/images/footprints.svg" width="32"/>
+       <span class="step-number">
+        04
+       </span>
+       <h3>
+        Inicia tu recorrido
+       </h3>
+       <p>
+        Sigue la ruta elegida y consulta los avisos relacionados con el trayecto.
+       </p>
+      </article>
+     </div>
+    </div>
+   </section>
+   <!-- SECCIÓN 2: CARACTERISTICAS -->
+   <section class="section" id="features">
+    <div class="container">
+     <div class="section-heading">
+      <h2>
+       Características
+      </h2>
+      <p>
+       Herramientas para desplazarte con más contexto y menos incertidumbre
+      </p>
+     </div>
+     <div class="features-grid">
+      <article class="feature-card">
+       <img alt="" class="icon" height="48" src="../../../Desktop/UPC%20V/IHC/SafeRoute_Web_Integrada/safe-route/images/shield.svg" width="48"/>
+       <h3>
+        Rutas seguras
+       </h3>
+       <p>
+        Compara trayectos considerando zonas de riesgo, iluminación y lugares de apoyo.
+       </p>
+       <span class="feature-tag">
+        Planificación de rutas
+       </span>
+      </article>
+      <article class="feature-card">
+       <img alt="" class="icon" height="48" src="../../../Desktop/UPC%20V/IHC/SafeRoute_Web_Integrada/safe-route/images/clock.svg" width="48"/>
+       <h3>
+        Información oportuna
+       </h3>
+       <p>
+        Consulta información contextual de tu recorrido y su última actualización.
+       </p>
+       <span class="feature-tag">
+        Contexto de la zona
+       </span>
+      </article>
+      <article class="feature-card">
+       <img alt="" class="icon" height="48" src="../../../Desktop/UPC%20V/IHC/SafeRoute_Web_Integrada/safe-route/images/bell.svg" width="48"/>
+       <h3>
+        Alertas locales
+       </h3>
+       <p>
+        Consulta avisos sobre incidentes y cambios relevantes cerca de tu ruta
+       </p>
+       <span class="feature-tag">
+        Prevención y orientación
+       </span>
+      </article>
+      <article class="feature-card">
+       <img alt="" class="icon" height="48" src="../../../Desktop/UPC%20V/IHC/SafeRoute_Web_Integrada/safe-route/images/users.svg" width="48"/>
+       <h3>
+        Comunidad
+       </h3>
+       <p>
+        Conoce cómo los reportes ciudadanos pueden aportar información para otros usuarios.
+       </p>
+       <span class="feature-tag">
+        Reportes colaborativos
+       </span>
+      </article>
+     </div>
+    </div>
+   </section>
+  </main>
+  <!-- Footer -->
+  <footer class="site-footer" id="about">
+   <div class="container footer-inner">
+    <div class="footer-about">
+     <a href="#home">
+      <img alt="SafeRoute" src="../../../Desktop/UPC%20V/IHC/SafeRoute_Web_Integrada/safe-route/images/logo-sf.svg"/>
+      <span>
+       SafeRoute
+      </span>
+     </a>
+     <p>
+      Tu seguridad, nuestro objetivo
+     </p>
+     <p>
+      Una propuesta de CivisTech para Lima Metropolitana
+     </p>
+    </div>
+    <div class="footer-column">
+     <h2>
+      Producto
+     </h2>
+     <a href="#how-it-works">
+      Cómo funciona
+     </a>
+     <a href="#features">
+      Características
+     </a>
+     <a href="#alerts">
+      Rutas y Alertas
+     </a>
+    </div>
+    <div class="footer-column">
+     <h2>
+      Información
+     </h2>
+     <a href="#about">
+      Sobre CivisTech
+     </a>
+     <a href="#home">
+      Volver al inicio
+     </a>
+     <a href="#route-planner">
+      Planificar una ruta
+     </a>
+    </div>
+   </div>
+  </footer>
+ </body>
 </html>
